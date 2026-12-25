@@ -6,6 +6,8 @@ from groq import Groq
 def check_prompt(prompt):
     try:
         api_key = st.secrets["GROQ_API_KEY"]
+        st.write("API Key Loaded:",bool(api_key))
+        st.write("API Key Length:",len(api_key))
 
         client = Groq(api_key=api_key)
 
